@@ -1,0 +1,7 @@
+APP_NAME = "Library System"
+DB_FILE = "library_system.database"
+DEFAULT_ADMIN_USERNAME = "admin"
+DEFAULT_ADMIN_PASSWORD = "admin123"
+ISSUE_DAYS = 14
+MAX_ISSUE_DAYS = 14
+PENALTY_PER_DAY = 1

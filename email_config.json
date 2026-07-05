@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "sender_email": "siddharthdabhi007@gmail.com",
+  "app_password": "zsmo cdjl eylc oqyx",
+  "sender_name": "Library System"
+}

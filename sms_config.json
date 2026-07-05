@@ -1,0 +1,17 @@
+{
+  "enabled": false,
+  "api_url": "",
+  "api_key": "",
+  "sender_id": "7990741455",
+  "route": "otp",
+  "method": "post",
+  "payload_type": "json",
+  "api_key_param": "api_key",
+  "mobile_param": "mobile",
+  "otp_param": "otp",
+  "message_param": "message",
+  "sender_id_param": "sender_id",
+  "route_param": "route",
+  "message_template": "Your OTP code is {otp}. Do not share this with anyone.",
+  "headers": {}
+}

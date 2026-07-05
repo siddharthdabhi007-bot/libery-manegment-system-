@@ -1,0 +1,21 @@
+BG = "#020617"
+SIDEBAR = "#0b1220"
+PANEL = "#f1f5f9"
+CARD = "#ffffff"
+SOFT = "#f8fafc"
+ACCENT = "#2563eb"
+ACCENT2 = "#7c3aed"
+ACCENT3 = "#10b981"
+TEXT = "#0f172a"
+MUTED = "#64748b"
+TEXT_MUTED = "#64748b"
+WHITE = "#ffffff"
+SUCCESS = "#16a34a"
+DANGER = "#dc2626"
+BORDER = "#e2e8f0"
+
+FONT_TITLE = ("Segoe UI", 28, "bold")
+FONT_H1 = ("Segoe UI", 20, "bold")
+FONT_H2 = ("Segoe UI", 13, "bold")
+FONT_BODY = ("Segoe UI", 10)
+FONT_SMALL = ("Segoe UI", 9)

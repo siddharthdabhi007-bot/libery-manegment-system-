@@ -1,0 +1,7 @@
+# Install these for full features:
+openpyxl
+opencv-python
+pyzbar
+qrcode[pil]
+beautifulsoup4
+requests
